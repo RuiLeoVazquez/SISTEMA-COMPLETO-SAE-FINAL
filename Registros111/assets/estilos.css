@@ -1,0 +1,53 @@
+body {
+    background: #f3f6fb;
+    color: #263247;
+}
+
+.barra {
+    background: #203b63;
+}
+
+.card {
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px #1d355710;
+}
+
+.btn-principal {
+    background: #315f9b;
+    color: white;
+}
+
+.btn-principal:hover {
+    background: #244a7b;
+    color: white;
+}
+
+.acceso {
+    max-width: 30rem;
+}
+
+.enlace-menu {
+    color: #203b63;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #dbe3ed;
+}
+
+.enlace-menu:hover {
+    background: #e8f0fa;
+    color: #152c4d;
+}
+
+/* Al imprimir se oculta el menu y los botones */
+@media print {
+    nav, .d-print-none {
+        display: none !important;
+    }
+    body {
+        background: white;
+    }
+    .card {
+        box-shadow: none;
+    }
+}

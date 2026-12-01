@@ -1,0 +1,44 @@
+SISTEMA ESCOLAR (PHP + MySQL)
+
+Necesita XAMPP (Apache y MySQL). No se abre con doble clic ni con Live Server.
+
+COMO INSTALARLO
+1. Copia la carpeta Registros dentro de C:\xampp\htdocs
+   (debe quedar C:\xampp\htdocs\Registros\login.php).
+2. En el panel de XAMPP inicia Apache y MySQL.
+3. Abre http://localhost/Registros/login.php
+   La base de datos sae_escolar, sus tablas y el administrador se crean solos
+   (tambien se puede importar base_datos_sae.sql desde phpMyAdmin).
+
+ADMINISTRADOR
+   Correo:      admin@escuela.edu.mx
+   Contraseña:  Admin#Escuela2026
+   (cambiala desde "Cuentas y solicitudes" > "Nueva contraseña")
+
+SI ALGO FALLA
+- "Not found": revisa que la carpeta este en htdocs y que no haya una carpeta de mas.
+- "Base de datos fuera de servicio": MySQL esta apagado.
+- Si MySQL usa otro usuario o contraseña, se cambian en conexion.php.
+
+ARCHIVOS
+  login.php            inicio y cierre de sesion
+  registro.php         el alumno nuevo pide su cuenta (queda pendiente)
+  index.php            menu del administrador y del maestro
+  panel_alumno.php     pantalla del alumno
+  usuarios.php         cuentas: activar, bloquear, crear acceso, nuevo administrador
+  catalogo.php         alumnos, profesores, materias y grupos (agregar, editar, eliminar)
+  asignar.php          asignar grupo y asignar materia
+  calificaciones.php   captura de calificaciones por unidad
+  consultas.php        todos los listados y reportes (consultas.php?tipo=...)
+  maestro_alumnos.php  el maestro actualiza datos de sus alumnos
+  funciones.php        sesion, permisos y diseño de las paginas
+  conexion.php         conexion a MySQL
+  base_datos_sae.sql   tablas y administrador
+  assets/estilos.css   estilos
+
+USO
+- Administrador: registra alumnos y profesores en los catalogos, les crea su acceso en
+  "Cuentas y solicitudes" (ahi aparece la contraseña inicial), asigna grupos y materias.
+- Maestro: captura calificaciones de sus materias y actualiza datos de sus alumnos.
+- Alumno: solicita su cuenta en registro.php; el administrador la activa.
+  Despues consulta sus materias y calificaciones.
